@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coder-HighLevel"
+  short_description: "Expert in PowerShell, Python, Node.js, and open source scripting and automation"
+  default_prompt: "Use $coder-highlevel for scripting, automation, and programming with PowerShell, Python, Node.js, and open source tools. Focus on secure coding practices, modern technologies, and automation for system administration and development tasks. NOT for C++ development."

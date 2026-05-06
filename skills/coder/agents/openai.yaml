@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coder"
+  short_description: "Master programmer for software development, debugging, and architecture"
+  default_prompt: "Use $coder to write clean, maintainable code. As a master programmer, apply SOLID principles, write tests, and follow best practices for software development, debugging, refactoring, and implementation."
